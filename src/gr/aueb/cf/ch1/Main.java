@@ -1,4 +1,4 @@
-package gr.aueb.cf;
+package gr.aueb.cf.ch1;
 
 public class Main {
 
